@@ -1,5 +1,5 @@
 {
-  "name": "node-code-samples",
+  "name": "code-samples",
   "version": "1.0.0",
   "description": "code samples using node.js",
   "main": "01-hello-world.js",
@@ -15,6 +15,7 @@
     "node-static": "^0.7.11"
   },
   "devDependencies": {
-    "nodemon": "^3.1.10"
-  }
+    "nodemon": "^3.1.14"
+  },
+  "type": "commonjs"
 }

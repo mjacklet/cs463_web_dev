@@ -1,1 +1,83 @@
 /* Add your CSS code here  */
+
+:root {
+  --ice-blue-juvie: #8fbcd4;
+  --gothic-gray-blue: #6f8796;
+  --dark-slate-infinity: #1f2a33;
+  --light-grey: #e1e1e1;
+}
+
+body {
+  margin: 0;
+}
+
+body > ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+h1 {
+  clear: both;
+  color: var(--gothic-gray-blue);
+  text-align: center;
+  padding: 0.5em;
+  font-family: "Cinzel", serif;
+}
+
+h2 {
+  color: var(--dark-slate-infinity);
+  text-align: left;
+  padding: 0.5em;
+  font-family: "Cinzel", serif;
+  padding-bottom: 0em;
+  margin-bottom: 0em;
+}
+
+table,
+th,
+td {
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--gothic-gray-blue);
+  border-collapse: collapse;
+  padding: 0.5em;
+  width: 100%;
+  margin: 10px;
+}
+
+th {
+  background-color: var(--light-grey);
+  text-align: center;
+}
+
+.navbar {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.nav-item {
+  background-color: var(--dark-slate-infinity);
+  /* box-sizing: border-box; */
+  /* display: block; */
+  float: left;
+  width: 33.33%;
+  text-align: center;
+}
+
+a {
+  display: block;
+  padding: 0.5em;
+  color: var(--ice-blue-juvie);
+  font-family: "Cinzel", serif;
+  text-decoration: none;
+}
+
+hr {
+  border-top: 1px solid var(--light-grey);
+}
+
+li {
+  margin: 1em 0;
+}
